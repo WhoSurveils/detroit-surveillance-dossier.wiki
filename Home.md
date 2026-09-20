@@ -2,6 +2,11 @@
 
 > Who surveils Detroit — and what organizations, technology, laws, funding, and integrations make it possible?
 
+<p align="center">
+  <img src="images/detroit-rtcc-project-green-light.png" alt="Detroit Real Time Crime Center monitoring Project Green Light video" width="760">
+</p>
+<p align="center"><sub><b>Detroit's Real Time Crime Center / Project Green Light monitoring environment.</b> Image: WDET, <i>Tracked and Traced: Does Project Green Light in Detroit reduce crime?</i> <a href="https://wdet.org/2022/02/03/tracked-and-traced-does-project-green-light-in-detroit-reduce-crime/">Source</a>.</sub></p>
+
 This wiki is a public-facing index for research in the **Who Surveils? — Detroit Surveillance Dossier**.
 
 The project documents Detroit's public/private surveillance ecosystem using open-source, auditable records with the goal of making the research reproducible.
@@ -30,19 +35,34 @@ The central question is simple:
 
 # Detroit surveillance in practice
 
-Images should be added only when the image source and its relationship to Detroit are verified.
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="images/project-green-light-partner-sign.png" alt="Detroit Project Green Light partner sign at a participating business" width="360"><br>
+<b>Project Green Light participant signage</b><br>
+<sub>Signage outside a Detroit Project Green Light partner location. Image: WDET. <a href="https://wdet.org/2022/02/03/tracked-and-traced-does-project-green-light-in-detroit-reduce-crime/">Source</a>.</sub>
+</td>
+<td width="50%" align="center">
+<img src="images/project-green-light-store-display.png" alt="Interior of a Detroit Project Green Light business with surveillance display" width="360"><br>
+<b>Project Green Light business interior</b><br>
+<sub>Participant-location interior showing surveillance display. Image: WDET. <a href="https://wdet.org/2022/02/03/tracked-and-traced-does-project-green-light-in-detroit-reduce-crime/">Source</a>.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<img src="images/dtw-mcnamara-terminal.png" alt="Detroit Metropolitan Airport McNamara Terminal" width="360"><br>
+<b>Detroit Metropolitan Airport</b><br>
+<sub>McNamara Terminal at DTW. Included as Detroit airport infrastructure context. Image: Wayne County Airport Authority. <a href="https://www.metroairport.com/dtw-media-gallery">Source</a>.</sub>
+</td>
+<td width="50%" align="center">
+<img src="images/dtw-evans-terminal.png" alt="Detroit Metropolitan Airport Evans Terminal" width="360"><br>
+<b>Detroit Metropolitan Airport / Evans Terminal</b><br>
+<sub>Evans Terminal at DTW. Included as Detroit airport infrastructure context. Image: Wayne County Airport Authority. <a href="https://www.metroairport.com/dtw-media-gallery">Source</a>.</sub>
+</td>
+</tr>
+</table>
 
-Preferred image classes:
-
-| Image | What it should establish |
-|---|---|
-| DPD Real Time Crime Center / Project Green Light | Actual Detroit police monitoring environment |
-| Project Green Light location | Actual Detroit public/private deployment |
-| Detroit transportation operations | Actual MDOT/DDOT or other verified transportation monitoring |
-| Detroit border / airport infrastructure | Actual system operated by the identified agency |
-| Confirmed hardware | Exact product or clearly labeled product-family example |
-
-Generic product imagery should never be presented as an image of an actual Detroit deployment unless the exact model is independently confirmed.
+Generic product imagery should not be presented as an image of an actual Detroit deployment unless the exact model or deployment is independently confirmed.
 
 ---
 
@@ -187,14 +207,14 @@ Tracks surveillance vans and other movable surveillance infrastructure where pro
 
 # Devices documented in Detroit
 
-| Device / family | Detroit evidence | Status |
-|---|---|---|
-| Project Green Light network cameras | Participant agreements require qualifying IP surveillance cameras | **FAMILY CONFIRMED — EXACT MODELS UNVERIFIED** |
-| Axis-related PGL architecture | Tier One installer requirements include Axis certification and reseller status | **CONFIRMED RELATIONSHIP** |
-| Genetec video environment | DPD evidence records identify Project Green Light video from the Genetec system | **CONFIRMED** |
-| ShotSpotter acoustic sensors | DPD surveillance-technology records document acoustic gunshot-detection infrastructure | **CONFIRMED** |
-| Skydio UAS | City surveillance-technology records identify Skydio unmanned aircraft | **CONFIRMED PRODUCT RELATIONSHIP** |
-| PoE network infrastructure | PGL installer requirements document gigabit PoE switching | **FAMILY CONFIRMED — EXACT MODELS UNVERIFIED** |
+| Device / family                     | Detroit evidence                                                                       | Status                                         |
+| ----------------------------------- | -------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| Project Green Light network cameras | Participant agreements require qualifying IP surveillance cameras                      | **FAMILY CONFIRMED — EXACT MODELS UNVERIFIED** |
+| Axis-related PGL architecture       | Tier One installer requirements include Axis certification and reseller status         | **CONFIRMED RELATIONSHIP**                     |
+| Genetec video environment           | DPD evidence records identify Project Green Light video from the Genetec system        | **CONFIRMED**                                  |
+| ShotSpotter acoustic sensors        | DPD surveillance-technology records document acoustic gunshot-detection infrastructure | **CONFIRMED**                                  |
+| Skydio UAS                          | City surveillance-technology records identify Skydio unmanned aircraft                 | **CONFIRMED PRODUCT RELATIONSHIP**             |
+| PoE network infrastructure          | PGL installer requirements document gigabit PoE switching                              | **FAMILY CONFIRMED — EXACT MODELS UNVERIFIED** |
 
 See:
 
