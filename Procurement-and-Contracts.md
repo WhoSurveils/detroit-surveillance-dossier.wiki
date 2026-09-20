@@ -1,19 +1,10 @@
 # Procurement and Contracts
 
-Detroit surveillance systems are acquired through a mix of:
+Detroit surveillance systems are acquired through City contracts, amendments, grants, software licenses, installation contracts, maintenance agreements, and privately funded participant infrastructure.
 
-* City contracts
-* contract amendments
-* grant-funded procurements
-* software licenses
-* installation contracts
-* maintenance agreements
-* participant-funded private infrastructure
-* interdepartmental technology contracts
+This page records documented procurement relationships.
 
-This page tracks documented procurement relationships.
-
-A contract establishes an authorized procurement relationship. It does not by itself establish that the full contract ceiling was spent, that every authorized device was deployed, or that every available technical capability was activated.
+**A contract amount is an authorized contract value unless spending records establish actual expenditures.**
 
 See:
 
@@ -26,199 +17,160 @@ See:
 
 ---
 
-# Major surveillance-related contracts
+# ShotSpotter / SoundThinking
 
-## ShotSpotter / SoundThinking
-
-### Contract 6004334
+## Contract 6003161
 
 **Contractor:** ShotSpotter, Inc.
-**System:** Subscription-based gunshot detection, location, and forensic-analysis services
-**Department:** Detroit Police Department
+**Purpose:** Existing gunshot-detection system
+**Total contract amount:** **$1,500,000**
+**Original term:** November 23, 2020 through November 23, 2024
+
+A 2022 amendment extended the existing deployment.
+
+**Source:**
+
+* [Detroit City Council — September 20, 2022 agenda, Contract 6003161](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=cb288629-5a3f-44f3-a90b-fbdf01551f15&lang=English)
+
+---
+
+## Contract 6004334
+
+**Contractor:** ShotSpotter, Inc.
+**Purpose:** Expansion of subscription-based gunshot detection, location, and forensic-analysis services
 **Amount:** **$7,000,000**
 **Funding:** **100% City funding**
-**Term:** Upon City Council approval through June 30, 2026
-**Council approval:** October 11, 2022
-**Vote:** **5-4**
+**Term:** Through June 30, 2026
 
-The contract was originally submitted as:
+The contract was initially listed as ARPA-funded. The final correction changed the funding source to City funding and extended the contract period.
 
-* 100% ARPA-funded
-* ending December 31, 2024
+**Sources:**
 
-The final corrected version changed the funding source to **100% City funding** and extended the term through June 30, 2026.
-
-### No votes
-
-* Gabriela Santiago-Romero
-* Mary Waters
-* Angela Whitfield-Calloway
-* Mary Sheffield
-
-The approval process later became part of litigation over compliance with Detroit's Community Input Over Government Surveillance ordinance.
-
-See:
-
-* [[Audio and Gunshot Detection]]
-* [[Votes]]
-* [[Surveillance Legislation]]
+* [Detroit City Council — October 11, 2022 post-meeting minutes](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=c3cede6d-3555-4116-aa6c-328014ba86b8&lang=English)
+* [Detroit City Council — Contract 6004334 correction and attachments](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=c3cede6d-3555-4116-aa6c-328014ba86b8&Item=34&Tab=attachments&lang=English)
+* [Detroit City contract revision summary](https://pub-detroitmi.escribemeetings.com/filestream.ashx?DocumentId=59834)
 
 ---
 
-## Evolv Technology
+## Contract 6004334-A1
 
-### Contract 6004421
+**Contractor:** SoundThinking, Inc.
+**Purpose:** Continued ShotSpotter gunshot-detection services
+**Increase:** **$2,058,778**
+**Total contract amount:** **$9,058,788**
+**Amended term:** Through March 31, 2027
+
+**Sources:**
+
+* [BridgeDetroit — ShotSpotter contract extension approved](https://www.bridgedetroit.com/shotspotter-contract-extension-approved/)
+* [Michigan Advance — June 30, 2026 Council vote](https://michiganadvance.com/2026/06/30/detroit-city-council-narrowly-votes-to-extend-gunshot-detection-tech-after-passionate-split-debate/)
+
+See: [[Audio and Gunshot Detection]]
+
+---
+
+# Evolv Technology
+
+## Contract 6004421
 
 **Contractor:** Evolv Technology
-**System:** Evolv Express weapons-detection systems
-**Department:** Detroit Police Department
+**Purpose:** Ten Express dual-lane weapon-detection systems and four operational test kits
 **Amount:** **$1,342,989.60**
-**Term:** Upon City Council approval through June 30, 2026
+**Term:** Through June 30, 2026
 
-The procurement included:
+**Sources:**
 
-* 10 Express dual-lane system licenses
-* 10 Express dual-lane units
-* 4 operational test kits
-* associated training and support
+* [Detroit City Council — May 10, 2022 formal-session record](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=b0ac3782-c453-4ba0-b041-0444be5d17b5&lang=English)
+* [BridgeDetroit — Crowd-sized metal detectors coming to Detroit](https://www.bridgedetroit.com/crowd-sized-metal-detectors-coming-to-detroit/)
 
-City Council approved the contract **7-2** on May 10, 2022.
-
-### No votes
-
-* Gabriela Santiago-Romero
-* Angela Whitfield-Calloway
-
-See:
-
-* [[Hardware Inventory]]
-* [[Votes]]
-* [[Funding and Donations]]
+See: [[Hardware Inventory]]
 
 ---
 
-# Freeway camera and license plate reader project
+# Motorola Solutions
 
-Detroit's freeway surveillance project is not represented by one contract.
+## Contract 6004555
 
-The documented procurement environment includes camera/LPR installation, engineering, software licensing, storage infrastructure, and LPR hardware/services.
+**Contractor:** Motorola Solutions, Inc.
+**Purpose:** License Plate Recognition cameras for DPD public safety
+**Amount:** **$5,000,000**
+**Funding:** **100% ARPA funding**
+**Term:** Through June 30, 2026
+
+Public reporting described the deployment as 100 readers at 25 intersections.
+
+**Sources:**
+
+* [Detroit Office of Contracting and Procurement — Contract 6004555](https://pub-detroitmi.escribemeetings.com/filestream.ashx?DocumentId=81505)
+* [Detroit City Council — March 7, 2023 agenda](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=1ba69da0-d321-4314-ac14-72b44060d103&lang=English)
+* [FOX 2 Detroit — 100 license plate readers at 25 intersections](https://www.fox2detroit.com/news/city-council-approves-100-license-plate-readers-at-25-detroit-intersections)
+
+See: [[License Plate Readers]]
 
 ---
 
-## Motor City Electric Utilities
+# Freeway Safety Project
 
-### Contract 6006053
+## Contract 6006053
 
 **Contractor:** Motor City Electric Utilities
-**Purpose:** Installation and related services for CCTV and license plate readers for freeway corridor coverage
-**Department:** Department of Public Works
+**Purpose:** Installation and related services for CCTV and LPRs for freeway corridor coverage
 **Amount:** **$17,500,000**
 **Funding:** **100% grant funding**
 **Term:** Through June 30, 2029
-**Council approval:** March 19, 2024
-**Vote:** **7-1**
 
-### No
+**Source:**
 
-* Gabriela Santiago-Romero
-
-### Not present
-
-* Coleman A. Young II
-
-This contract establishes a direct procurement relationship between the City and Motor City Electric Utilities for freeway CCTV and LPR installation.
-
-See:
-
-* [[Cameras]]
-* [[License Plate Readers]]
-* [[MDOT and Traffic Systems]]
-* [[Funding and Donations]]
+* [Detroit City Council — March 19, 2024 post-meeting minutes](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=f9f237d2-7883-4333-87ae-24d9c694de62&lang=English)
 
 ---
 
-## AECOM Great Lakes
-
-### Contract 6006050
+## Contract 6006050
 
 **Contractor:** AECOM Great Lakes, Inc.
 **Purpose:** Construction engineering and inspection services for the Freeway Safety Project
-**Department:** Department of Public Works
 **Amount:** **$2,000,000**
 **Funding:** **100% grant funding**
-**Term:** Three years from City Council approval
-**Council approval:** March 19, 2024
-**Vote:** **7-1**
+**Term:** Three years
 
-### No
+**Sources:**
 
-* Gabriela Santiago-Romero
-
-### Not present
-
-* Coleman A. Young II
-
-This contract supports the same broader freeway-safety project as Contract 6006053.
-
-It does not itself establish that AECOM operates the cameras or accesses the resulting surveillance data.
+* [Detroit City Council — March 19, 2024 formal-session record](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=f9f237d2-7883-4333-87ae-24d9c694de62&lang=English)
+* [Detroit Office of Contracting and Procurement — Contract 6006050](https://pub-detroitmi.escribemeetings.com/filestream.ashx?DocumentId=151816)
 
 ---
 
-## Genetec Omnicast licenses
-
-### Contract 3074606
+## Contract 3074606
 
 **Contractor:** Accurate Networks, LLC
-**Product:** Genetec Omnicast Enterprise licenses
-**Quantity:** **400 licenses**
+**Product:** 400 Genetec Omnicast Enterprise licenses
 **Purpose:** Freeway Camera Project
-**Department:** Detroit Police Department
 **Amount:** **$100,860**
 **Funding:** **100% grant funding**
 **Term:** Through December 30, 2024
 
-This procurement directly connects the freeway camera project to the Genetec video-management environment.
+**Source:**
 
-The contract establishes software licensing.
-
-It does not by itself establish the full system architecture, every connected camera, or every agency with access.
-
-See:
-
-* [[Genetec]]
-* [[RTCC and Video Integration]]
-* [[Network and Cellular Hardware]]
+* [Detroit City Council — May 7, 2024 agenda, Contract 3074606](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=4a02983a-c14b-4c96-a95f-1661504b9434&lang=English)
 
 ---
 
-## HPE storage system
-
-### Contract 3074597
+## Contract 3074597
 
 **Contractor:** Staples Contract & Commercial, LLC
 **Product:** HPE MSA 2060 storage array
-**Department:** Detroit Police Department
+**Purpose:** Data-storage system
 **Amount:** **$742,834.78**
 **Funding:** **100% grant funding**
 **Term:** Through December 31, 2024
 
-The procurement describes the equipment as a data-storage system.
+**Source:**
 
-The contract should be read with the freeway-camera and Genetec procurements when reconstructing the project's backend architecture.
-
-The record establishes acquisition of the storage system.
-
-It does not, without additional technical documentation, establish:
-
-* exact retention periods
-* storage allocation by surveillance system
-* network topology
-* outside-agency access
-* replication or backup architecture
+* [Detroit City Council — June 4, 2024 agenda, Contract 3074597](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=5e7e8275-38f4-4983-9f66-c6f78eb12a55&lang=English)
 
 See:
 
-* [[Hardware Inventory]]
+* [[Genetec]]
 * [[Network and Cellular Hardware]]
 * [[RTCC and Video Integration]]
 
@@ -229,134 +181,81 @@ See:
 ## Contract 6006209
 
 **Contractor:** Flock Group, Inc.
-**System:** Automatic license plate readers
-**Purpose:** Various freeway locations
-**Department:** Detroit Police Department
+**Purpose:** Automatic License Plate Readers for various freeway locations
 **Amount:** **$6,250,000**
 **Funding:** **100% grant funding**
 **Term:** Through June 3, 2029
 
-The contract was before City Council in May and June 2024.
+**Source:**
 
-This establishes a direct Detroit Police Department procurement relationship with Flock Group for freeway automatic license plate readers.
-
-The Flock procurement is separate from Detroit's earlier Motorola Solutions LPR deployment.
-
-Those systems should not be treated as a single vendor environment.
+* [Detroit City Council — June 4, 2024 agenda, Contract 6006209](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=5e7e8275-38f4-4983-9f66-c6f78eb12a55&lang=English)
 
 See:
 
 * [[Flock Safety]]
 * [[License Plate Readers]]
 * [[MDOT and Traffic Systems]]
-* [[Funding and Donations]]
 
 ---
 
-# Motorola Solutions license plate readers
-
-## 2023 LPR expansion
-
-**Vendor:** Motorola Solutions
-**System:** Automatic license plate readers
-**Amount:** **$5,000,000**
-**Planned expansion:** 100 LPR cameras at 25 intersections
-**Council approval:** September 26, 2023
-**Vote:** **7-2**
-
-### No votes
-
-* Gabriela Santiago-Romero
-* Latisha Johnson
-
-DPD stated during the approval process that it already operated LPR cameras and sought to expand the network.
-
-The 2023 procurement is a separate deployment from the later Flock freeway LPR contract.
-
-See:
-
-* [[License Plate Readers]]
-* [[Votes]]
-* [[Motorola Solutions]]
-
----
-
-# Genetec maintenance and installation
-
-Detroit's Genetec relationship extends beyond one project-specific software purchase.
-
-## Contract 6006358
-
-**Contractor:** Nerds Xpress, LLC
-**Purpose:** Preventive maintenance and installation services for existing City of Detroit Genetec systems
-**Department:** Department of Innovation and Technology
-**Amount:** **$750,000**
-**Funding:** **100% City funding**
-**Term:** Through January 27, 2028
-
-City Council approved the contract on February 18, 2025.
-
-The wording is significant because it identifies **existing City of Detroit Genetec systems**, rather than limiting Genetec to Project Green Light alone.
-
-This does not establish that every City Genetec deployment is accessible to DPD.
-
----
+# Genetec support and maintenance
 
 ## Contract 6006356
 
 **Contractor:** Accurate Networks, LLC
-**Purpose:** Preventive maintenance and installation services for existing City of Detroit Genetec systems
-**Department:** Department of Innovation and Technology
+**Purpose:** As-needed preventive maintenance and installation services for existing City of Detroit Genetec systems
 **Amount:** **$750,000**
 **Funding:** **100% City funding**
-**Term:** Three years from City Council approval
+**Term:** Three years
 
-This contract documents a second Genetec support/integration relationship.
+**Sources:**
+
+* [Detroit City Council — January 21, 2025 agenda](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=9607a854-2d77-4928-8be3-c54b4148bb9a&lang=English)
+* [Detroit Office of Contracting and Procurement — Contract 6006356](https://pub-detroitmi.escribemeetings.com/filestream.ashx?DocumentId=198356)
+
+---
+
+## Contract 6006358
+
+**Contractor:** Nerds Xpress, LLC
+**Purpose:** As-needed preventive maintenance and installation services for existing City of Detroit Genetec systems
+**Amount:** **$750,000**
+**Funding:** **100% City funding**
+**Term:** Through January 27, 2028
+
+**Sources:**
+
+* [Detroit City Council — February 18, 2025 post-meeting minutes](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=f7762c2d-cab6-419f-82fe-a206f829c0d6&lang=English)
+* [Detroit Office of Contracting and Procurement — Contract 6006358](https://pub-detroitmi.escribemeetings.com/filestream.ashx?DocumentId=203878)
 
 See:
 
 * [[Genetec]]
-* [[Project Green Light Vendors]]
-* [[RTCC and Video Integration]]
 * [[Relationships]]
 
 ---
 
-# Unmanned aircraft systems
+# Skydio
 
-## Skydio
-
-### Contract 6005323
+## Contract 6005323-A1
 
 **Contractor:** Skydio, Inc.
-**Department:** Detroit Fire Department
-**Original procurement:** 14 drones with software, training, and accessories
-**Purpose:** Overhead observation at fire events
-**Original amount:** **$296,776**
-**Funding:** **75% grant / 25% City funding**
-**Term:** Through May 31, 2026
-
-The Public Health and Safety Standing Committee recommended approval in May 2023.
-
-### Amendment 1 — Contract 6005323-A1
-
+**Purpose:** System software services for UAVs and additional departments
 **Increase:** **$120,000**
 **Total contract amount:** **$416,716**
-**Funding:** Grant / City funding
-**Purpose:** System software services for UAVs and additional departments
-**Contract term:** June 1, 2023 through May 31, 2026
+**Term:** June 1, 2023 through May 31, 2026
 
-The amendment appeared before City Council in 2025.
+**Source:**
 
-The amendment is important because its stated purpose expands software services beyond the original Detroit Fire Department procurement to **additional departments**.
+* [Detroit City Council — May 13, 2025 agenda, Contract 6005323-A1](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostAgenda&Id=2b32f207-263a-4654-be01-f3cde029e7e4&lang=English)
 
-The contract language alone does not identify every additional department.
+City surveillance reporting separately states that the Detroit Fire Department owned 14 Skydio X2E drones as of its 2025 reporting.
 
-See:
+**Source:**
 
-* [[Unmanned Aircraft Systems]]
-* [[Funding and Donations]]
-* [[People and Organizations]]
+* [City of Detroit — City CIOGS Specification Reports and Documents](https://detroitmi.gov/departments/office-chief-financial-officer/ocfo-divisions/office-contracting-and-procurement/city-ciogs-spec-reports-and-documents)
+
+See: [[Unmanned Aircraft Systems]]
 
 ---
 
@@ -366,47 +265,29 @@ See:
 
 **Contractor:** Airspace Link, Inc.
 **Purpose:** Unmanned Aerial Systems airspace-management program
-**Department:** Department of Innovation and Technology
 **Amount:** **$397,803**
 **Funding:** **100% City funding**
 **Term:** Three years
-**Council approval:** September 9, 2025
-**Vote:** **8-0**
 
-### Not present
+**Source:**
 
-* Angela Whitfield-Calloway
-
-This procurement should be treated separately from the purchase of drones themselves.
-
-Airspace management, drone hardware, operational control, and video/data access are different functions.
-
-See: [[Unmanned Aircraft Systems]]
+* [Detroit City Council — September 9, 2025 post-meeting minutes](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=af6cabe8-2312-4a42-8987-dd902b7141d1&lang=English)
 
 ---
 
-# Real Time Crime Center / video wall infrastructure
+# RTCC / Homeland Security video infrastructure
 
 ## Contract 6007061
 
 **Contractor:** Bluewater Technologies Group, Inc.
-**Purpose:** Maintenance and support for four Barco video walls, backend devices, and associated equipment
-**Department:** Detroit Police Department / Homeland Security
+**Purpose:** Maintenance and support for four Detroit Police and Homeland Security Barco video walls, backend devices, and associated equipment
 **Amount:** **$81,281**
 **Funding:** **100% City funding**
 **Term:** Three years
-**Council approval:** October 14, 2025
-**Vote:** **8-1**
 
-### No
+**Source:**
 
-* Gabriela Santiago-Romero
-
-The contract identifies four existing Barco video walls and associated backend devices.
-
-This establishes physical visualization infrastructure associated with Detroit Police and Homeland Security operations.
-
-It does not establish what every video wall can display or which external surveillance systems are connected.
+* [Detroit City Council — October 14, 2025 post-meeting minutes](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=393741ec-6177-4145-bcfd-274ad71ea518&lang=English)
 
 See:
 
@@ -416,63 +297,44 @@ See:
 
 ---
 
-# DPD vehicle / special upfit services
+# DPD special upfit services
 
 ## Contract 6007457
 
 **Contractor:** Security Solutions Services
 **Purpose:** Detroit Police Department special upfit services
-**Department:** Detroit Police Department
 **Amount:** **$950,000**
 **Funding:** **100% IPA funding**
 **Term:** One year
-**Council approval:** November 25, 2025
-**Vote:** **5-2**
-
-### No
-
-* Gabriela Santiago-Romero
-* Latisha Johnson
-
-### Not present
-
-* Mary Sheffield
-* Mary Waters
 
 The City Council record includes a DPD CIOGS report with the contract.
 
-Specific surveillance equipment installed through the contract should be identified from the CIOGS report before individual hardware is attributed to it.
+**Source:**
+
+* [Detroit City Council — November 25, 2025 post-meeting minutes](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=84bd5225-02d0-4679-879e-4808940b8175&lang=English)
 
 See:
 
 * [[Mobile Surveillance]]
 * [[Hardware Inventory]]
-* [[Open Leads]]
 
 ---
 
 # Axon
 
-Axon has multiple Detroit procurement relationships.
-
-Not every Axon contract is a surveillance contract.
-
-The relevant contracts should be separated by function.
-
----
-
 ## Contract 6005819
 
 **Contractor:** Axon Enterprise, Inc.
-**Product:** Virtual-reality training simulator equipment and software
-**Department:** Detroit Police Department
+**Purpose:** Virtual-reality training simulator equipment and software
 **Amount:** **$1,870,387.45**
 **Funding:** **100% ARPA funding**
 **Term:** Through June 30, 2026
 
-This is a training-system procurement.
+**Source:**
 
-It should not be counted as a camera, surveillance sensor, or evidence-management deployment.
+* [Detroit City Council — November 21, 2023 post-meeting minutes](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=54715fd5-7c63-4233-ad2f-cbc3e5d6ab79&lang=English)
+
+This procurement is a training-system contract and should not be counted as a camera or surveillance-sensor deployment.
 
 ---
 
@@ -480,42 +342,30 @@ It should not be counted as a camera, surveillance sensor, or evidence-managemen
 
 **Contractor:** Axon Enterprise, Inc.
 **Purpose:** Tasers and related accessories
-**Department:** Detroit Police Department
 **Amount:** **$23,176,198.54**
 **Funding:** **100% City funding**
 **Term:** Through December 31, 2033
 
-This establishes a major Axon procurement relationship.
+**Sources:**
 
-Taser procurement should remain analytically separate from Axon body cameras, evidence systems, real-time crime center products, or drone products unless the contract specifically includes those systems.
+* [Detroit City Council — November 21, 2023 post-meeting minutes](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=54715fd5-7c63-4233-ad2f-cbc3e5d6ab79&lang=English)
+* [Detroit Office of Contracting and Procurement — Contract 6005833](https://pub-detroitmi.escribemeetings.com/filestream.ashx?DocumentId=136736)
 
 ---
 
 ## Contract 6007497
 
 **Contractor:** Axon Enterprise, Inc.
-**Product:** TASER 10 certification five-year bundle
-**Department:** Detroit Police Department
+**Purpose:** TASER 10 Certification five-year bundle
 **Amount:** **$1,036,692.48**
 **Funding:** **100% City funding**
 **Term:** Through October 30, 2030
-**Council approval:** November 25, 2025
-**Vote:** **6-1**
 
-### No
+**Source:**
 
-* Gabriela Santiago-Romero
+* [Detroit City Council — November 25, 2025 post-meeting minutes](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=84bd5225-02d0-4679-879e-4808940b8175&lang=English)
 
-### Not present
-
-* Mary Sheffield
-* Mary Waters
-
-See:
-
-* [[Axon]]
-* [[People and Organizations]]
-* [[Relationships]]
+See: [[Axon]]
 
 ---
 
@@ -523,27 +373,13 @@ See:
 
 Project Green Light differs from a conventional City-owned camera procurement.
 
-Participating businesses generally purchase and maintain qualifying surveillance infrastructure required for participation.
+Participating businesses generally purchase and maintain qualifying equipment while DPD receives access to qualifying connected video.
 
-Documented participant requirements include:
+**Sources:**
 
-* network cameras
-* network connectivity
-* recording/storage infrastructure
-* PoE networking
-* signage
-* lighting
-* approved installation
-
-Project Green Light therefore combines:
-
-**private procurement**
-
-with
-
-**government system access and integration**
-
-Participant spending should not automatically be counted as City procurement.
+* [City of Detroit — Project Green Light Detroit](https://detroitmi.gov/departments/police-department/project-green-light-detroit)
+* [City of Detroit — Steps to Get Involved](https://detroitmi.gov/departments/police-department/project-green-light-detroit/steps-get-involved)
+* [City of Detroit — Estimated Costs to Get Involved](https://detroitmi.gov/departments/police-department/project-green-light-detroit/estimated-costs-get-involved)
 
 See:
 
@@ -556,274 +392,49 @@ See:
 
 # Procurement relationships
 
-| Entity                        | Documented procurement role                         |
-| ----------------------------- | --------------------------------------------------- |
-| ShotSpotter / SoundThinking   | Gunshot-detection services                          |
-| Evolv Technology              | Weapons-detection systems                           |
-| Motorola Solutions            | License plate reader deployment                     |
-| Flock Group                   | Freeway automatic license plate readers             |
-| Motor City Electric Utilities | CCTV/LPR installation                               |
-| AECOM Great Lakes             | Freeway surveillance project engineering/inspection |
-| Accurate Networks             | Genetec licensing and support                       |
-| Nerds Xpress                  | Genetec maintenance and installation                |
-| Staples Contract & Commercial | HPE storage system                                  |
-| Skydio                        | UAV hardware/software                               |
-| Airspace Link                 | UAS airspace-management system                      |
-| Bluewater Technologies Group  | DPD/Homeland Security video-wall support            |
-| Security Solutions Services   | DPD special vehicle/system upfit services           |
-| Axon Enterprise               | Police equipment and training systems               |
-
-A procurement relationship does not automatically establish:
-
-* ownership of all system data
-* operator status
-* live access
-* data sharing
-* system integration
-* vendor administrative access
-
-Those relationships are tracked separately in [[Relationships]].
+| Entity                        | Documented role                        | Source                                                                                                                                                      |
+| ----------------------------- | -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ShotSpotter / SoundThinking   | Gunshot-detection services             | [Contract 6004334](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=c3cede6d-3555-4116-aa6c-328014ba86b8&lang=English)          |
+| Evolv Technology              | Weapons-detection systems              | [Contract 6004421](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=b0ac3782-c453-4ba0-b041-0444be5d17b5&lang=English)          |
+| Motorola Solutions            | License plate recognition cameras      | [Contract 6004555](https://pub-detroitmi.escribemeetings.com/filestream.ashx?DocumentId=81505)                                                              |
+| Motor City Electric Utilities | Freeway CCTV/LPR installation          | [Contract 6006053](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=f9f237d2-7883-4333-87ae-24d9c694de62&lang=English)          |
+| AECOM Great Lakes             | Freeway project engineering/inspection | [Contract 6006050](https://pub-detroitmi.escribemeetings.com/filestream.ashx?DocumentId=151816)                                                             |
+| Accurate Networks             | Genetec licensing/support              | [3074606](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=4a02983a-c14b-4c96-a95f-1661504b9434&lang=English)                        |
+| Flock Group                   | Freeway ALPR                           | [6006209](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=5e7e8275-38f4-4983-9f66-c6f78eb12a55&lang=English)                        |
+| Nerds Xpress                  | Genetec support/install                | [6006358](https://pub-detroitmi.escribemeetings.com/filestream.ashx?DocumentId=203878)                                                                      |
+| Skydio                        | UAV software/services                  | [6005323-A1](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostAgenda&Id=2b32f207-263a-4654-be01-f3cde029e7e4&lang=English)                 |
+| Airspace Link                 | UAS airspace management                | [6007162](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=af6cabe8-2312-4a42-8987-dd902b7141d1&lang=English)                   |
+| Bluewater Technologies        | Barco video-wall support               | [6007061](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=393741ec-6177-4145-bcfd-274ad71ea518&lang=English)                   |
+| Security Solutions Services   | DPD special upfit                      | [6007457](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=84bd5225-02d0-4679-879e-4808940b8175&lang=English)                   |
+| Axon Enterprise               | Police equipment and training systems  | [Detroit Council contracts](https://pub-detroitmi.escribemeetings.com/Meeting.aspx?Agenda=PostMinutes&Id=54715fd5-7c63-4233-ad2f-cbc3e5d6ab79&lang=English) |
 
 ---
 
-# Contract amounts are ceilings
+# Boundaries
 
-Unless spending records establish otherwise, the dollar value shown in a City contract should be described as the:
+A contract does not automatically establish:
 
-**contract amount**
+* actual expenditure of the full contract amount
+* deployment of every authorized device
+* vendor access to surveillance data
+* administrative access
+* ownership of resulting data
+* information sharing
+* interoperability with another agency
 
-or
-
-**authorized contract value**
-
-It should not automatically be described as:
-
-**money spent**
-
-The distinction is especially important for:
-
-* multi-year service contracts
-* as-needed maintenance agreements
-* contract amendments
-* indefinite installation services
-* grant-funded programs
-* software/support agreements
-
----
-
-# People
-
-Named officials belong on procurement records where their documented action is material.
-
-Examples already established elsewhere in the dossier include council members who voted on contracts.
-
-See [[Votes]] for individual roll calls.
-
-Procurement documents should also be reviewed for:
-
-* contract signatories
-* procurement officers
-* department heads
-* chief financial officers
-* mayoral approvals
-* vendor signatories
-
-A person's name on a contract should be recorded with the exact role shown in the document.
-
-Signature authority does not establish personal responsibility for selecting a vendor unless the procurement record supports that conclusion.
-
----
-
-# Sources
-
-Primary records for this page include Detroit City Council agendas, formal-session minutes, Public Health and Safety Standing Committee records, Office of Contracting and Procurement contract attachments, and CIOGS documents.
-
-Key records include:
-
-* Contract 6004334 — ShotSpotter
-* Contract 6004421 — Evolv Technology
-* Contract 6006053 — Motor City Electric Utilities
-* Contract 6006050 — AECOM Great Lakes
-* Contract 3074606 — Genetec Omnicast licenses
-* Contract 3074597 — HPE MSA 2060 storage
-* Contract 6006209 — Flock Group
-* Contract 6006358 — Nerds Xpress / Genetec
-* Contract 6006356 — Accurate Networks / Genetec
-* Contract 6005323 / 6005323-A1 — Skydio
-* Contract 6007162 — Airspace Link
-* Contract 6007061 — Bluewater Technologies Group
-* Contract 6007457 — Security Solutions Services
-* Contract 6005819 — Axon
-* Contract 6005833 — Axon
-* Contract 6007497 — Axon
-
-See [[Sources of Interest]] for the master source ledger.
+See: [[Boundaries]]
 
 ---
 
 # Open leads
 
-## Motorola Solutions LPR contract
-
-Recover the exact City contract number for the $5 million 2023 Motorola Solutions automatic-license-plate-reader expansion.
-
-Confirm:
-
-* original contract
-* amendments
-* exact hardware models
-* software licenses
-* installation contractor
-* retention services
-* database access
-* contract term
-* funding split
-
----
-
-## Original ShotSpotter procurement
-
-Locate the contract that preceded Contract 6004334.
-
-Confirm:
-
-* contract number
-* original start date
-* initial amount
-* coverage area
-* funding source
-* amendments
-* original council vote
-
----
-
-## Flock Contract 6006209
-
-Recover the complete contract attachment and final post-meeting roll call.
-
-Confirm:
-
-* exact camera quantity
-* exact Flock model/family
-* installation responsibility
-* recurring service fees
-* retention period
-* sharing configuration
-* network requirements
-* warranty/support terms
-
----
-
-## Freeway project funding
-
-Identify the grant awards supporting:
-
-* Contract 6006053
-* Contract 6006050
-* Contract 3074606
-* Contract 3074597
-* Contract 6006209
-
-Record:
-
-* granting agency
-* grant program
-* award number
-* award amount
-* local match
-* grant recipient
-* approved purpose
-
-See: [[Funding and Donations]]
-
----
-
-## Genetec architecture
-
-Determine which City Genetec environments are covered by:
-
-* Contract 6006356
-* Contract 6006358
-
-Identify:
-
-* departments
-* sites
-* servers
-* licenses
-* camera counts
-* federation relationships
-* maintenance scope
-
-Do not assume all City Genetec systems are federated.
-
----
-
-## Project Green Light
-
-Identify City-paid contracts that support the government side of Project Green Light separately from privately purchased participant equipment.
-
-Prioritize:
-
-* RTCC infrastructure
-* Genetec servers/licenses
-* storage
-* network connectivity
-* support contracts
-* integration contracts
-
----
-
-## Body-worn cameras
-
-Recover Detroit's Axon body-camera procurement history separately from Taser contracts.
-
-Document:
-
-* contract numbers
-* device generations
-* quantities
-* Evidence.com or other evidence-management subscriptions
-* replacement schedule
-* contract amendments
-* total authorized value
-
----
-
-## Facial recognition
-
-Recover procurement records for Detroit's facial-recognition environment.
-
-Confirm:
-
-* vendor
-* contract number
-* contract dates
-* amount
-* software version
-* maintenance/support
-* database licenses
-* amendments
-
-See: [[Facial Recognition]]
-
----
-
-## DPD special upfit contract
-
-Review the CIOGS report attached to Contract 6007457.
-
-Identify the exact:
-
-* sensors
-* cameras
-* radios
-* antennas
-* computing equipment
-* vehicle platforms
-* communications hardware
-
-Do not assign specific equipment to the contract until the attached report establishes it.
+* Recover the full Flock 6006209 contract attachment and final roll call.
+* Identify the grant programs supporting the freeway-camera contracts.
+* Recover all Detroit facial-recognition procurement contracts.
+* Recover Axon body-camera and evidence-management contracts separately from Taser contracts.
+* Review the CIOGS attachment for Contract 6007457 and identify the exact surveillance equipment covered.
+* Identify Project Green Light government-side contracts separately from participant-paid hardware.
+* Recover the original Skydio Contract 6005323 and document the original amount, equipment quantities, funding split, and approving vote directly from the contract record.
 
 ---
 
