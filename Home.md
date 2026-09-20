@@ -83,6 +83,7 @@ For the quickest overview:
 11. [[Regional and Federal Integration]]
 12. [[Relationships]]
 13. [[Timeline]]
+14. [[People and Organizations]]
 
 For the evidence behind the project:
 
@@ -495,6 +496,8 @@ Use [[Sources of Interest]] to locate the underlying records.
 Use [[Timeline]] to establish when relationships occurred.
 
 Use [[Relationships]] to see how entities connect.
+
+Use [[People and Organizations]] to identify documented operators, access holders, governing bodies, funders, vendors, integrators, and regional/federal organizations.
 
 Use [[Open Leads]] to see what remains unresolved.
 
