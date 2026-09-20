@@ -1,69 +1,214 @@
 # Who Surveils Detroit?
 
-> Who surveils Detroit — and what organizations, technology, laws, funding, and integrations make it possible?
+> Who surveils Detroit - and what organizations, tech, laws, funding, and integrations make it possible?
 
-This wiki documents surveillance infrastructure in Detroit, Michigan, and the public, private, regional, state, federal, and cross-border systems that materially connect to it.
+This wiki is a simple face for some of the research done for the **Who Surveils? - Detroit Surveillance Dossier**.
 
-The goal is to answer a simple question: **who surveils?**
+The project surfaces Detroit's public/private surveillance ecosystem using open-source, auditable records with the goal of being reproducible.
 
-That means separating the organizations that **operate**, **own**, **fund**, **provide**, **manufacture**, **integrate**, **procure**, **govern**, and **have documented access to** surveillance systems.
+It is not limited to cameras. We are looking at:
 
-Detroit is particularly significant because its surveillance environment includes a large public-private camera program, police real-time video operations, regional and state systems, and an international border.
+* government bodies
+* police and public-safety programs
+* private businesses
+* vendors
+* integrators
+* legislation
+* contracts
+* funding
+* equipment and hardware
+* regional and federal connections
+* border and cross-border systems
+* documented access and information-sharing relationships
 
-Claims in this wiki should be reproducible from the cited evidence. A relationship is documented only as far as the evidence establishes it.
+The central question is simple:
+
+**Who surveils?**
 
 ---
 
-## Start here
+# Detroit surveillance in practice
 
-> **WIP — still getting everything together.** Pages and relationships will change as records are collected and validated.
+> **IMAGE SLOT — DPD Real Time Crime Center / Project Green Light**
+>
+> *Detroit Police Department personnel monitoring Project Green Light video in the Real Time Crime Center. Use an actual City of Detroit/DPD image and retain the source credit.*
 
-### Who is surveilling
+|                                             |                                                 |
+| ------------------------------------------- | ----------------------------------------------- |
+| **Project Green Light location**            | **Detroit transportation / traffic operations** |
+| *Actual Detroit deployment image.*          | *Official Detroit/MDOT image.*                  |
+| **Detroit Police / mobile surveillance**    | **Detroit border / airport infrastructure**     |
+| *Actual Detroit deployment when confirmed.* | *Official image tied to the documented system.* |
 
-* [[Detroit Police Department]]
-* [[City and County Surveillance Entities]]
-* [[Private Camera Networks]]
-* [[Detroit Public Schools]]
-* [[Transit Surveillance]]
-* [[Michigan State Police]]
-* [[Michigan Department of Transportation]]
-* [[Airport and Border Surveillance]]
-* [[Federal Agencies]]
+Images will be added only when their source and relationship to Detroit are verified.
 
-### Systems
+---
 
-* [[Project Green Light]]
-* [[RTCC and Video Integration]]
-* [[Private Camera Networks]]
-* [[License Plate Readers]]
-* [[Facial Recognition]]
-* [[Body Worn Cameras]]
-* [[Transit Surveillance]]
-* [[MDOT and Traffic Systems]]
-* [[Airport and Border Surveillance]]
-* [[Mobile Surveillance]]
-* [[Audio and Gunshot Detection]]
+# Start here
 
-### Regional + federal
+For the quickest overview:
 
-* [[Regional and Federal Integration]]
-* [[Michigan Intelligence and Fusion Centers]]
-* [[Federal Agencies]]
-* [[UASI and Homeland Security Funding]]
-* [[Airport and Border Surveillance]]
-* [[Detroit Windsor Cross Border Systems]]
+1. [[Detroit Police Department]]
+2. [[Project Green Light]]
+3. [[RTCC and Video Integration]]
+4. [[Private Camera Networks]]
+5. [[License Plate Readers]]
+6. [[Facial Recognition]]
+7. [[Audio and Gunshot Detection]]
+8. [[Transit Surveillance]]
+9. [[MDOT and Traffic Systems]]
+10. [[Airport and Border Surveillance]]
+11. [[Regional and Federal Integration]]
+12. [[Relationships]]
+13. [[Timeline]]
 
-### Vendors + integrators
+For the evidence behind the project:
 
-Only vendors with a documented Detroit-area relationship belong here.
+* [[Sources of Interest]]
+* [[Boundaries]]
+* [[Open Leads]]
 
-* [[Axis Communications]]
-* [[Genetec]]
-* [[Project Green Light Vendors]]
+---
 
-Additional vendors will be added after Detroit-specific deployment, procurement, integration, or contractual evidence is established.
+# Who is surveilling?
 
-### Hardware
+## [[Detroit Police Department]]
+
+Primary City law-enforcement surveillance operator.
+
+Documented systems include:
+
+* Project Green Light
+* Real Time Crime Center
+* facial recognition
+* license plate readers
+* gunshot detection
+* body-worn cameras
+* mobile surveillance
+* unmanned aircraft systems
+
+DPD should not automatically be treated as the owner of every system it can access.
+
+## [[City and County Surveillance Entities]]
+
+Documents surveillance systems operated by City of Detroit departments and Wayne County entities outside DPD.
+
+City, county, police, transportation, airport, and private systems should remain separate unless records establish an integration or access relationship.
+
+## [[Michigan State Police]]
+
+Separate state law-enforcement and intelligence environment.
+
+Relevant Detroit relationships will be documented only where records establish a connection.
+
+## [[Michigan Department of Transportation]]
+
+Operates transportation monitoring and intelligent-transportation infrastructure affecting Detroit and the surrounding region.
+
+Transportation monitoring should not automatically be treated as police surveillance.
+
+## [[Transit Surveillance]]
+
+Documents separate surveillance environments associated with:
+
+* Detroit Department of Transportation
+* Detroit People Mover
+* SMART
+* other Detroit-area transit entities where relevant
+
+## [[Private Camera Networks]]
+
+Private cameras enter Detroit's surveillance environment through several mechanisms.
+
+Project Green Light is the best-documented example.
+
+Ownership, police access, integration, storage, and monitoring are separate relationships.
+
+## [[Federal Agencies]]
+
+Documents direct federal systems and documented federal involvement in Detroit, including relevant activity involving:
+
+* CBP
+* DHS
+* TSA
+* FBI
+
+Detroit's location on the U.S.-Canada border creates federal surveillance infrastructure that is separate from DPD's municipal systems unless records establish a connection.
+
+---
+
+# Core systems
+
+## [[Project Green Light]]
+
+Detroit's large public/private camera-integration program.
+
+Launched in 2016 with eight gas stations, Project Green Light connects qualifying participant surveillance systems to DPD.
+
+DPD reported **1,030 Project Green Light locations for 2024**.
+
+That is a location count, not a camera count.
+
+## [[RTCC and Video Integration]]
+
+DPD's Real Time Crime Center is a central monitoring and intelligence environment within the Crime Intelligence Unit.
+
+Project Green Light is one documented video input.
+
+## [[Private Camera Networks]]
+
+Documents privately owned cameras connected to or otherwise made available to government surveillance systems.
+
+Private ownership does not mean police lack access.
+
+Police access does not mean police own the camera.
+
+## [[License Plate Readers]]
+
+DPD has documented license-plate-reader capability.
+
+Current vendors, exact hardware, sharing relationships, retention, and outside-agency access require system-specific evidence.
+
+## [[Facial Recognition]]
+
+DPD operates a policy-governed facial-recognition program.
+
+Department policy treats facial-recognition results as investigative leads rather than positive identifications.
+
+## [[Audio and Gunshot Detection]]
+
+Detroit uses ShotSpotter gunshot-detection technology.
+
+DPD policy states Department members cannot use the system to monitor live audio from the acoustic sensors.
+
+## [[Body Worn Cameras]]
+
+Documents DPD body-worn camera equipment, evidence systems, procurement, retention, and confirmed Axon relationships.
+
+## [[Unmanned Aircraft Systems]]
+
+Documents DPD unmanned-aircraft systems and the surveillance-technology review process.
+
+Skydio has a documented Detroit relationship.
+
+## [[Mobile Surveillance]]
+
+Documents surveillance vans, mobile systems, trailers, and other movable surveillance infrastructure where deployment is established.
+
+---
+
+# Devices documented in Detroit
+
+| Device / family                  | Detroit evidence                                                           | Status                                                       |
+| -------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| Project Green Light IP cameras   | PGL requires network cameras meeting City/DPD requirements                 | **FAMILY CONFIRMED — EXACT MODEL UNVERIFIED**                |
+| Axis-related camera architecture | PGL Tier One installers require Axis certification/reseller status         | **CONFIRMED relationship; exact deployed models unverified** |
+| Genetec video system             | DPD policy identifies Project Green Light evidence from the Genetec system | **CONFIRMED**                                                |
+| ShotSpotter acoustic sensors     | DPD policy documents acoustic gunshot-detection system                     | **CONFIRMED**                                                |
+| Skydio UAS                       | City surveillance-technology records identify Skydio UAS                   | **CONFIRMED product relationship**                           |
+| PoE network infrastructure       | PGL installer requirements document PoE gigabit switching                  | **FAMILY CONFIRMED — EXACT MODEL UNVERIFIED**                |
+
+See:
 
 * [[Hardware Inventory]]
 * [[Cameras]]
@@ -72,229 +217,397 @@ Additional vendors will be added after Detroit-specific deployment, procurement,
 * [[Audio and Gunshot Detection]]
 * [[Network and Cellular Hardware]]
 
-### Laws + money
+---
 
-* [[Surveillance Legislation]]
-* [[Procurement and Contracts]]
-* [[Funding and Donations]]
-* [[Votes]]
+# Regional + federal integration
 
-### Research
+## [[Regional and Federal Integration]]
 
-* [[Timeline]]
-* [[People and Organizations]]
-* [[Relationships]]
-* [[Sources of Interest]]
-* [[Open Leads]]
-* [[Atlanta Cross Reference]]
-* [[Boundaries]]
+Maps documented relationships among:
+
+* Detroit
+* Wayne County
+* Michigan agencies
+* regional transportation systems
+* federal agencies
+* border systems
+* intelligence-sharing environments
+
+There is no evidence supporting a description of all Detroit-area surveillance as one single unrestricted network.
+
+## [[Michigan Intelligence and Fusion Centers]]
+
+Documents Michigan intelligence/fusion-center infrastructure and Detroit relationships where established.
+
+Fusion-center participation does not automatically establish access to every participating agency's surveillance system.
+
+## [[UASI and Homeland Security Funding]]
+
+Documents Homeland Security funding, regional governance, communications, command infrastructure, and surveillance-related projects affecting Detroit.
+
+Funding does not establish access.
+
+## [[MDOT and Traffic Systems]]
+
+Documents roadway CCTV, traffic sensors, intelligent transportation systems, traffic-management infrastructure, and verified interfaces.
+
+## [[Airport and Border Surveillance]]
+
+Detroit's border environment includes surveillance systems associated with:
+
+* Detroit Metropolitan Wayne County Airport
+* CBP
+* TSA
+* Detroit-Windsor Tunnel
+* Ambassador Bridge
+* Gordie Howe International Bridge
+* other verified border infrastructure
+
+Separate operators should not be treated as one system.
+
+## [[Detroit Windsor Cross Border Systems]]
+
+Documents surveillance and information-sharing infrastructure spanning or supporting the Detroit-Windsor border environment.
+
+Cross-border interoperability does not automatically establish unrestricted cross-border access to local police systems.
 
 ---
 
-## Rules
+# Vendors + integrators
 
-This dossier follows an evidence-first standard.
+The entities below are included only where a Detroit-specific vendor, supplier, service, integration, or procurement relationship has been documented.
 
-A record is evidence of what the record actually establishes.
+A vendor relationship does not make the company the government surveillance operator.
 
-**Funding does not automatically establish access.**
+* [[Axis Communications]]
+* [[Genetec]]
+* [[Project Green Light Vendors]]
+* [[Axon]]
+* [[ShotSpotter]]
+* [[Skydio]]
 
-**A contract does not automatically establish deployment.**
+Additional vendors will be added only after Detroit-specific evidence establishes the relationship.
 
-**A procurement authorization does not establish that the full authorized amount was spent.**
-
-**A vendor's advertised capability does not establish that Detroit enabled or purchased that capability.**
-
-**Interoperability does not establish active information sharing.**
-
-**Participation or registration does not automatically establish continuous live monitoring.**
-
-**Technical access does not automatically establish that the access is routinely exercised.**
-
-**A product family does not establish an exact hardware model.**
-
-**A historical deployment does not establish current operation.**
-
-**Event-specific access does not establish standing access.**
-
-Relationships involving contracts, donations, grants, employment, board membership, procurement, political action, integrations, information sharing, and government votes are documented as those relationships. Their existence alone does not establish wrongdoing, improper influence, or a conflict of interest.
-
-Where records disagree, the discrepancy should be preserved rather than silently resolved.
-
-Evidence status used throughout this wiki:
-
-* **CONFIRMED**
-* **FAMILY CONFIRMED — EXACT MODEL UNVERIFIED**
-* **HISTORICALLY CONFIRMED — CURRENT STATUS UNVERIFIED**
-* **CONTRACT CONFIRMED — DEPLOYMENT UNVERIFIED**
-* **PLANNED**
-* **PROPOSED**
-* **SECONDARY SOURCE ONLY**
-* **OPEN LEAD**
-* **NOT ESTABLISHED**
+Logo/trademark note: company names and logos are trademarks of their respective owners. Logos used in this wiki should come from official company or company-provided sources and are included solely to identify documented entities discussed in the research.
 
 ---
 
-## Common Intelligence Picture
+# Laws + money
 
-### Project Green Light connects privately owned cameras to DPD
+## [[Surveillance Legislation]]
 
-Detroit Police Department and the City of Detroit launched **Project Green Light Detroit on January 1, 2016**.
+Detroit and Michigan laws, ordinances, policies, and surveillance-technology review requirements that:
 
-The program began with **eight gas stations**.
+* authorize
+* fund
+* require
+* regulate
+* constrain
 
-Project Green Light participants provide, install, operate, and maintain surveillance cameras at their own expense under requirements established by DPD and the City.
+surveillance systems.
 
-The City's current participant agreement requires at least four network-based surveillance cameras at a participating location and requires compatible storage and network infrastructure.
+## [[Procurement and Contracts]]
 
-DPD approves the cameras and associated installation. Project Green Light sites are connected to DPD after a post-installation audit.
+Tracks:
 
-**Status: CONFIRMED**
+* contracts
+* amendments
+* purchase orders
+* cooperative purchases
+* support agreements
+* budget authority
+* grants
 
-See: [[Project Green Light]]
+A contract ceiling is not automatically actual spending.
 
-### Project Green Light is a public-private surveillance network, not simply a collection of City-owned cameras
+## [[Funding and Donations]]
 
-The participating entity bears the cost of its cameras, network connection, storage, lighting, signage, and required cloud services.
+Separates:
 
-The City describes the system as providing real-time camera connections between participating locations and DPD.
+* City funding
+* county funding
+* state funding
+* federal grants
+* private spending
+* participant spending
+* donations
+* sponsorship
 
-The Project Green Light agreement therefore documents an important ownership distinction:
+Funding does not establish access.
 
-**private participant → owns/provides infrastructure**
+## [[Votes]]
 
-**DPD/City → establishes requirements and approves installation**
+Records surveillance-related legislative and oversight outcomes and roll calls where verified.
 
-**DPD → receives access to the connected surveillance system**
-
-The exact ownership arrangement for every historical or current Green Light installation has not yet been individually audited.
-
-**Status: CONFIRMED at the program level**
-
-See: [[Project Green Light]] and [[Private Camera Networks]]
-
-### Project Green Light feeds connect to DPD's Real Time Crime Center
-
-The City states that Project Green Light participants install high-definition cameras and network connections capable of consistently streaming video to DPD.
-
-The City further states that DPD and the City devote staff to receiving, monitoring, and analyzing Project Green Light video feeds in the **Real Time Crime Center (RTCC)**.
-
-DPD maintains a separate RTCC directive governing the center.
-
-**Status: CONFIRMED**
-
-See: [[RTCC and Video Integration]]
-
-### The RTCC is part of DPD's Crime Intelligence function
-
-DPD's RTCC directive places the Real Time Crime Center within the **Crime Intelligence Unit**.
-
-Its stated purpose includes providing investigative support, identifying crime patterns and offenders, and providing immediate information to officers during criminal activity.
-
-The directive describes the use of available camera feeds and other databases in providing actionable intelligence.
-
-**Status: CONFIRMED**
-
-See: [[Detroit Police Department]] and [[RTCC and Video Integration]]
-
-### DPD policy documents virtual patrol of available camera feeds
-
-A published DPD RTCC directive describes personnel assigned to **virtual patrol** continuously cycling through available camera feeds and observing locations for activity that may require a police response.
-
-This establishes a documented DPD operational use of available camera feeds.
-
-It does **not**, by itself, establish that every connected camera is continuously watched by a person.
-
-**Status: CONFIRMED**
-
-See: [[RTCC and Video Integration]]
-
-### Project Green Light requires local and longer-term video storage
-
-The current Project Green Light participant agreement requires footage to be stored on an approved SD/SDHC card and requires at least **30 days** of storage through a network-attached storage device or compatible cloud storage.
-
-The participant bears this expense.
-
-**Status: CONFIRMED**
-
-See: [[Project Green Light]]
-
-### Project Green Light has a controlled installer/integration architecture
-
-DPD maintains approved Project Green Light vendors.
-
-Its Tier One Installer Agreement requires Tier One installers to have:
-
-* AXIS certification;
-* AXIS camera reseller status;
-* Approved Genetec Partner status; and
-* the ability to provide a **Federation Key** to DPD.
-
-The agreement also describes camera/NAS programming, cloud connection, network configuration, and point-to-point communications among potential installer responsibilities.
-
-This is strong evidence of an **Axis/Genetec technical relationship within the Project Green Light architecture**.
-
-It does **not yet establish that every Project Green Light camera is manufactured by Axis, an exact Axis camera model, or the exact Genetec software/version currently operated by DPD.**
-
-**Status: CONFIRMED — architecture/vendor relationship**
-**Exact deployed hardware/software: OPEN LEAD**
-
-See: [[Axis Communications]], [[Genetec]], [[Project Green Light Vendors]], and [[Hardware Inventory]]
-
-### DPD maintains an approved Project Green Light vendor ecosystem
-
-The City's current approved-vendor page separates businesses into categories including:
-
-* camera installers;
-* cloud-storage vendors;
-* sign vendors; and
-* Green Light vendors.
-
-This establishes that Project Green Light is supported by multiple private suppliers rather than a single installer.
-
-Appearance on the City's approved-vendor list establishes approved-vendor status. It does **not** by itself establish how many Green Light sites a vendor installed, current revenue from the program, or continued service at a particular location.
-
-**Status: CONFIRMED**
-
-See: [[Project Green Light Vendors]]
-
-### Facial recognition is separately governed by DPD policy
-
-DPD maintains a facial-recognition directive.
-
-The published policy limits facial-recognition use to specified investigations and states that a facial-recognition result is an **investigative lead** and cannot by itself serve as the sole ground for an arrest or arrest-warrant application.
-
-The precise systems, databases, vendors, procurement history, audit history, and external information flows require separate validation.
-
-**Status: CONFIRMED — DPD capability/policy**
-
-See: [[Facial Recognition]]
+A vote establishes government action, not motive.
 
 ---
 
-## Boundaries
+# Research
 
-This wiki follows surveillance relationships outside Detroit when they materially connect back to Detroit.
+## [[Timeline]]
 
-That includes Wayne County, Michigan State Police, Michigan transportation and intelligence systems, regional transit, federal agencies, Detroit Metropolitan Wayne County Airport, and the U.S.-Canada border.
+Chronology of major Detroit surveillance deployments, integrations, contracts, legislation, funding, and access relationships.
 
-Their presence in the dossier does **not** mean that Detroit Police Department controls those systems.
+## [[People and Organizations]]
 
-Likewise:
+Index of documented:
 
-* a federal grant does not establish federal access to the funded system;
-* a regional network does not establish unrestricted regional access;
-* a fusion-center relationship does not establish access to every participating agency's surveillance data;
-* a private camera does not become City-owned because DPD can access it;
-* a Green Light participant does not establish that every camera at that property is connected to DPD;
-* Axis-compatible requirements do not establish an exact Axis camera deployment;
-* Genetec partner/federation requirements do not establish every Genetec feature as enabled;
-* ALPR interoperability does not establish a specific agency's ability to query Detroit records;
-* participation in a task force does not establish database access;
-* a camera visible in an image will not be assigned an exact model solely from its appearance.
+* operators
+* officials
+* funders
+* vendors
+* integrators
+* regional/federal organizations
 
-Detroit's international-border environment also requires additional care.
+## [[Relationships]]
 
-CBP, DHS, bridge and tunnel operators, airport authorities, Canadian agencies, Michigan agencies, and Detroit agencies may operate separate systems in the same geographic area. Those systems will not be treated as one surveillance network unless records establish the connections between them.
+Maps documented links using exact verbs such as:
 
-See [[Boundaries]] for the complete methodology.
+* operates
+* owns
+* funds
+* provides
+* manufactures
+* integrates
+* procures
+* contracts with
+* shares with
+* can request
+* has access
+* requires
+* governs
+* administers
+
+## [[Sources of Interest]]
+
+Source ledger for records used across the wiki.
+
+## [[Open Leads]]
+
+Research queue for questions that are not yet proven.
+
+## [[Atlanta Cross Reference]]
+
+Uses the Atlanta dossier to identify research leads and comparable systems.
+
+Atlanta evidence is not evidence about Detroit.
+
+## [[Boundaries]]
+
+Defines what the evidence supports and what should not be inferred.
+
+Read this page before drawing conclusions from relationships in the dossier.
+
+---
+
+# Common intelligence picture
+
+Current evidence supports the following high-level picture.
+
+## Project Green Light
+
+Detroit Police Department and the City launched Project Green Light in 2016 with eight gas stations.
+
+The program connects privately provided surveillance infrastructure to DPD.
+
+DPD reported 1,030 Project Green Light locations for 2024.
+
+A location is not the same as a camera.
+
+## Public + private cameras
+
+Detroit's surveillance environment includes both:
+
+* government surveillance systems
+* privately owned cameras made accessible to DPD
+
+Project Green Light participants generally provide and maintain their own cameras and supporting infrastructure under the standard agreement.
+
+DPD receives remote access to qualifying connected video.
+
+Private ownership and police access should not be counted as the same relationship.
+
+## Real Time Crime Center
+
+DPD operates a Real Time Crime Center within its Crime Intelligence Unit.
+
+The RTCC receives and analyzes Project Green Light video and supports police operations and investigations.
+
+DPD policy documents periodic virtual patrol of Project Green Light locations.
+
+Technical access does not mean every camera is continuously watched.
+
+## Genetec
+
+Genetec is documented in Detroit's Project Green Light architecture.
+
+Project Green Light Tier One installer requirements call for Approved Genetec Partner status and Federation Key capability.
+
+A DPD evidence policy separately identifies Project Green Light video evidence from the Genetec system.
+
+Federation capability does not establish unrestricted external access.
+
+## Axis
+
+Project Green Light Tier One installer requirements call for Axis certification and Axis camera reseller status.
+
+The participant agreement also references Axis-approved SD/SDHC storage.
+
+This establishes an Axis technical relationship.
+
+It does not establish that every Project Green Light camera is an Axis camera or identify every exact deployed model.
+
+## Gunshot detection
+
+Detroit uses ShotSpotter gunshot-detection technology.
+
+DPD policy documents the vendor review/notification process and limits Department access to recorded audio associated with qualifying incidents.
+
+The policy states DPD members cannot monitor live sensor audio.
+
+## Facial recognition
+
+DPD operates a facial-recognition program subject to Department policy and Board of Police Commissioners oversight.
+
+A facial-recognition result is treated as an investigative lead.
+
+## Regional integration
+
+Detroit sits within overlapping:
+
+* municipal
+* county
+* state
+* transportation
+* intelligence
+* federal
+* border
+
+environments.
+
+The evidence does not establish one single unrestricted Detroit regional surveillance network.
+
+## Federal involvement
+
+Detroit's international-border location creates direct federal surveillance activity in the region.
+
+Federal involvement, grant funding, task-force participation, interoperability, or physical proximity does not by itself establish permanent federal access to DPD surveillance systems.
+
+---
+
+# Rules
+
+## Evidence first
+
+Claims should be traceable to a source.
+
+## Exact relationships
+
+If the evidence says:
+
+**funds**
+
+do not write:
+
+**operates**
+
+If it says:
+
+**provides**
+
+do not write:
+
+**has access**
+
+If it says:
+
+**integrates**
+
+do not assume:
+
+**owns**
+
+## Separate operators from vendors
+
+A company manufacturing, supplying, or integrating surveillance technology is not automatically the surveillance operator.
+
+## Separate current from historical
+
+Historical counts, contracts, deployments, and leadership should remain dated.
+
+## Registration ≠ integration
+
+A registered private camera is not automatically live-accessible to police.
+
+## Capability ≠ deployment
+
+A vendor feature is not a Detroit deployment unless Detroit-specific evidence supports it.
+
+## Funding ≠ access
+
+Private, regional, state, or federal funding does not itself grant system access.
+
+## Interoperability ≠ access
+
+A technical interface, federation capability, or regional architecture does not prove an active connection or unrestricted sharing.
+
+## Budget authority ≠ actual spending
+
+Authorized amounts are not automatically final expenditures.
+
+## Proposed ≠ deployed
+
+A proposed surveillance technology should remain identified as proposed until procurement or deployment is established.
+
+## Relationship ≠ wrongdoing
+
+A contract, donation, board seat, campaign contribution, employment relationship, vendor relationship, technical integration, or legislative vote should be documented for what it is.
+
+None of those facts alone proves:
+
+* wrongdoing
+* improper influence
+* conflict of interest
+* surveillance access
+* quid pro quo
+
+Connections are legitimate research leads.
+
+Conclusions require evidence.
+
+See: [[Boundaries]]
+
+---
+
+# Image sources and credits
+
+Image links should be tied to source pages that substantiate the relationship shown.
+
+| Image                             | What it supports                             | Source                                        |
+| --------------------------------- | -------------------------------------------- | --------------------------------------------- |
+| DPD RTCC / Project Green Light    | Actual Detroit police monitoring environment | City of Detroit Project Green Light page      |
+| Project Green Light location      | Actual Detroit public/private deployment     | City of Detroit / verified participant source |
+| Detroit transportation operations | Transportation CCTV/sensor environment       | MDOT / City / agency source                   |
+| Detroit border/airport system     | Actual border or airport infrastructure      | Responsible agency source                     |
+| Confirmed hardware product        | Product identification only                  | Official manufacturer source                  |
+
+Generic product imagery must be labeled illustrative when the exact Detroit model is not confirmed.
+
+---
+
+# Reproduce the research
+
+Use [[Sources of Interest]] to find the underlying records.
+
+Use [[Timeline]] to establish when relationships occurred.
+
+Use [[Relationships]] to see how entities connect.
+
+Use [[Open Leads]] to see what is still unresolved.
+
+Use [[Boundaries]] to understand what should and should not be inferred.
+
+---
+
+**Who Surveils? — Detroit Surveillance Infrastructure**
