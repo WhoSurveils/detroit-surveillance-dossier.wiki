@@ -207,14 +207,14 @@ Tracks surveillance vans and other movable surveillance infrastructure where pro
 
 # Devices documented in Detroit
 
-| Device / family                     | Detroit evidence                                                                       | Status                                         |
-| ----------------------------------- | -------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| Project Green Light network cameras | Participant agreements require qualifying IP surveillance cameras                      | **FAMILY CONFIRMED — EXACT MODELS UNVERIFIED** |
-| Axis-related PGL architecture       | Tier One installer requirements include Axis certification and reseller status         | **CONFIRMED RELATIONSHIP**                     |
-| Genetec video environment           | DPD evidence records identify Project Green Light video from the Genetec system        | **CONFIRMED**                                  |
-| ShotSpotter acoustic sensors        | DPD surveillance-technology records document acoustic gunshot-detection infrastructure | **CONFIRMED**                                  |
-| Skydio UAS                          | City surveillance-technology records identify Skydio unmanned aircraft                 | **CONFIRMED PRODUCT RELATIONSHIP**             |
-| PoE network infrastructure          | PGL installer requirements document gigabit PoE switching                              | **FAMILY CONFIRMED — EXACT MODELS UNVERIFIED** |
+| Device / family | Detroit evidence | Status |
+|---|---|---|
+| Project Green Light network cameras | Participant agreements require qualifying IP surveillance cameras | **FAMILY CONFIRMED — EXACT MODELS UNVERIFIED** |
+| Axis-related PGL architecture | Tier One installer requirements include Axis certification and reseller status | **CONFIRMED RELATIONSHIP** |
+| Genetec video environment | DPD evidence records identify Project Green Light video from the Genetec system | **CONFIRMED** |
+| ShotSpotter acoustic sensors | DPD surveillance-technology records document acoustic gunshot-detection infrastructure | **CONFIRMED** |
+| Skydio UAS | City surveillance-technology records identify Skydio unmanned aircraft | **CONFIRMED PRODUCT RELATIONSHIP** |
+| PoE network infrastructure | PGL installer requirements document gigabit PoE switching | **FAMILY CONFIRMED — EXACT MODELS UNVERIFIED** |
 
 See:
 
